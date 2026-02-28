@@ -1,0 +1,28 @@
+link{
+    background-color: red;
+    color: blue;
+}
+a:visited{
+    background-color: beige;
+    color:green ;
+}
+aho:ver{
+    background-color: yellow;
+    color: black;
+    cursor: wait;
+}
+a:active{
+    background-color: chartreuse;
+    color: orange;
+}
+h1{
+    background-color: lab(95.87% -28.49 92.98);
+    color: black;
+}
+p{
+    text-transform: lowercase;
+    letter-spacing: 10px;
+    word-spacing: 20px;
+    line-height: 30px;
+    text-shadow: 10px 10px red;
+}
